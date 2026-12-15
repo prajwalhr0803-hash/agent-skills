@@ -1,5 +1,15 @@
 # caveman-help
 
+## Description
+
+Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or "caveman help".
+
+## What this skill does
+
+Display this reference card when invoked. One-shot — do NOT change mode, write flag files, or persist anything. Output in caveman style.
+
+Mode stick until changed or session end. `/caveman status` reports current mode without changing it. Claude Code and the standalone OpenCode plugin read stored state; other hosts answer from the conversation and mark it `(not tracked by this host)`.
+
 Quick-reference card. One shot, no mode change.
 
 ## What it does

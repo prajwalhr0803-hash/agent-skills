@@ -1,6 +1,6 @@
 {
   "name": "@prajwalraopersonal/agent-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agent skills starter kit: UI, caveman, ponytail, RTK, and custom workflow skills with a one-command setup CLI for LLM agents.",
   "license": "MIT",
   "type": "module",

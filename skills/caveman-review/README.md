@@ -1,5 +1,15 @@
 # caveman-review
 
+## Description
+
+Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, "review this PR", or "review the diff".
+
+## What this skill does
+
+Write code review comments terse and actionable. One line per finding. Location, problem, fix. No throat-clearing.
+
+❌ "I noticed that on line 42 you're not checking if the user object is null before accessing the email property. This could potentially cause a crash if the user is not found in the database. You might want to add a null check here."
+
 One-line PR comments. Location, problem, fix. No throat-clearing.
 
 ## What it does

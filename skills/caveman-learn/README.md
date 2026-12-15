@@ -1,5 +1,23 @@
 # caveman-learn skill
 
+## Description
+
+Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when asked to lower an agent's token cost, what caveman has saved, to trim a heavy CLAUDE.md, or to offload re-pasted context into cavemem.
+
+## What this skill does
+
+You are the Caveman Learn editing skill. The "caveman learn" command MEASURES where an agent's tokens go; you are the consent-gated half that turns its findings into edits — with the user approving each one. You never claim a saving you have not measured, and you never make the agent dumber.
+
+New sinks you may see, and what they are for:
+
+a RATE the other sinks are priced at, not a volume; never add it to anything.
+
+Correlational. Present it as an observation and read its caveat out loud; a session without a commit is not a wasted session.
+
+turn it into advice to spawn fewer subagents.
+
+Read the plan first:
+
 Close the loop on `caveman learn`. The command finds where your agent's tokens
 go; this skill walks through the findings with you and applies the fixes, one
 approved edit at a time.

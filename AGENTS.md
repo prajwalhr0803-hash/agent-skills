@@ -107,7 +107,7 @@ git status                               # filtered output smoke test
 ## Package layout
 
 ```
-skills/<name>/     One folder per skill. SKILL.md at the root of each.
+skills/<name>/     One folder per skill. SKILL.md holds agent instructions. README.md is the human-readable doc for people browsing the folder.
 bin/setup.mjs      Setup CLI. No dependencies. Node 18+.
 AGENTS.md          This file. Canonical for LLM agents.
 README.md          Human quickstart.

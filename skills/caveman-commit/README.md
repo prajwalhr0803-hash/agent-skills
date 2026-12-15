@@ -1,5 +1,17 @@
 # caveman-commit
 
+## Description
+
+Write a Conventional Commits message compressed to intent only. Use for "write a commit", "commit message", /commit or /caveman-commit.
+
+## What this skill does
+
+Write commit messages terse and exact. Conventional Commits format. No fluff. Why over what.
+
+Diff: new endpoint for user profile with body explaining the why
+
+Diff: breaking API change
+
 Terse Conventional Commits. Why over what.
 
 ## What it does
