@@ -1,0 +1,33 @@
+{
+  "name": "@prajwalraopersonal/agent-skills",
+  "version": "0.1.0",
+  "description": "Agent skills starter kit: UI, caveman, ponytail, RTK, and custom workflow skills with a one-command setup CLI for LLM agents.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agent-skills": "./bin/setup.mjs"
+  },
+  "files": [
+    "skills",
+    "bin/setup.mjs",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "opencode",
+    "llm",
+    "skills",
+    "setup",
+    "rtk",
+    "caveman",
+    "ponytail"
+  ],
+  "scripts": {
+    "setup": "node bin/setup.mjs",
+    "list": "node bin/setup.mjs --list",
+    "smoke": "node bin/setup.mjs --dry-run"
+  }
+}
